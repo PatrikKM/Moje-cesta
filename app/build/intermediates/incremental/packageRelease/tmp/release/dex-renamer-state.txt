@@ -1,0 +1,4 @@
+#Sun Nov 15 07:20:39 CET 2026
+base.0=C\:\\Users\\patrikspravce\\AndroidStudioProjects\\Moje-cesta\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
